@@ -4,7 +4,7 @@
 [!["Google Scholar](https://img.icons8.com/?size=100&id=drPiDBy9kkJ3&format=png&color=000000)](https://scholar.google.com/citations?user=WbSU8bAAAAAJ&hl=en&authuser=1)
 [!["LinkedIn"](https://img.icons8.com/?size=100&id=13930&format=png&color=000000)](https://www.linkedin.com/in/ryan-mccoppin-4611a223/)
 [!["Orcid ID"](https://img.icons8.com/?size=100&id=ve6L0KkSotok&format=png&color=000000)](https://orcid.org/0000-0003-2020-0758)
-[!<img src="Security_plus.png" width="100">](https://cp.certmetrics.com/CompTIA/en/public/verify/credential/b7556e606d6244f797014e64e1485c36)
+[<img src="Security_plus.png" width="100">](https://cp.certmetrics.com/CompTIA/en/public/verify/credential/b7556e606d6244f797014e64e1485c36)
 
 
 ### Topics of interest
