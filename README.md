@@ -25,9 +25,9 @@
 </td>
 <td>
 
-- Lua
+- Cryptography
 - Rust
-- Computer Graphics
+- Game Engines & Simulation
    
 </td>
 <td>
